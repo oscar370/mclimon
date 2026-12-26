@@ -8,7 +8,6 @@
   # devenv.sh/languages/
   languages.javascript = {
     enable = true;
-    pnpm.enable = true;
     bun.enable = true;
   };
 
