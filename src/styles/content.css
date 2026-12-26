@@ -1,4 +1,3 @@
-/* src/styles/content.css */
 @layer components {
   .content {
     color: var(--muted-foreground);
