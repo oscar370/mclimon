@@ -9,6 +9,7 @@
   languages.javascript = {
     enable = true;
     pnpm.enable = true;
+    bun.enable = true;
   };
 
   # See full reference at https://devenv.sh/reference/options/
